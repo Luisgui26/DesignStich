@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Header } from '@/components/header';
 
 const heroImage = 'https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=1400&q=80';
 const projectImage = 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80';
@@ -9,18 +10,7 @@ const testimonialImage = 'https://images.unsplash.com/photo-1499714608240-22fc6a
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white selection:bg-primary selection:text-black">
-      <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-black/20 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-12">
-          <span className="text-sm uppercase tracking-[0.35em] font-bold text-white/80">Digital Atelier</span>
-          <div className="hidden md:flex items-center gap-10 text-xs uppercase tracking-[0.35em] text-white/70">
-            <a className="transition hover:text-primary" href="#about">Sobre</a>
-            <a className="transition hover:text-primary" href="#work">Portfólio</a>
-            <a className="transition hover:text-primary" href="#services">Serviços</a>
-            <a className="transition hover:text-primary" href="#contact">Contato</a>
-          </div>
-          <Button variant="outline" size="sm" className="hidden md:inline-flex">Fale conosco</Button>
-        </div>
-      </nav>
+      <Header />
 
       <section className="relative overflow-hidden pt-28">
         <div className="mx-auto max-w-7xl px-6 pb-20 pt-10 lg:px-12">
