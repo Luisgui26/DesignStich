@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'The Digital Atelier | Bespoke Web Design',
-  description: 'Premium digital design studio crafting immersive brand experiences.',
+  title: 'Digital Atelier | Web Design Moderno e Elegante',
+  description: 'Estúdio de design digital que cria sites elegantes, com presença online forte e foco em resultados reais.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
+    <html lang="pt-BR" className="dark">
       <body>{children}</body>
     </html>
   );
